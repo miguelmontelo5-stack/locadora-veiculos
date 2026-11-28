@@ -1,6 +1,6 @@
-import { Route, Routes, useLocation, useNavigate } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import './App.css';
-import { Alert, Button, Card, Navbar } from './components';
+import { Navbar } from './components';
 import Home from './pages/Home';
 import MarcaList from './pages/marcas/MarcaList';
 import MarcaForm from './pages/marcas/MarcaForm';
@@ -17,44 +17,7 @@ import ClienteForm from './pages/clientes/ClienteForm';
 import LocacaoList from './pages/locacoes/LocacaoList';
 import LocacaoForm from './pages/locacoes/LocacaoForm';
 import DevolucaoForm from './pages/locacoes/DevolucaoForm';
-
-interface EstadoNavegacaoLocacao {
-  mensagemSucesso?: string;
-}
-
-function isEstadoNavegacaoLocacao(
-  valor: unknown,
-): valor is EstadoNavegacaoLocacao {
-  return typeof valor === 'object' && valor !== null;
-}
-
-function LocacaoDetalhesPlaceholder() {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const mensagem = isEstadoNavegacaoLocacao(location.state)
-    ? (location.state.mensagemSucesso ?? '')
-    : '';
-
-  return (
-    <div>
-      <Alert type="success" message={mensagem} />
-      <Card
-        title="Detalhes da Locação — será implementado na Fase 6"
-        subtitle="Visualização consolidada de contrato, vistorias, pagamentos e nota fiscal"
-      >
-        <p className="text-muted mb-3">
-          Esta tela detalhada será entregue na Fase 6 com gestão completa de
-          contrato, vistorias, pagamentos e emissão de nota fiscal.
-        </p>
-        <Button
-          label="Voltar para Locações"
-          variant="secondary"
-          onClick={() => navigate('/locacoes')}
-        />
-      </Card>
-    </div>
-  );
-}
+import LocacaoDetalhe from './pages/locacoes/LocacaoDetalhe';
 
 function App() {
   return (
@@ -91,7 +54,7 @@ function App() {
           <Route path="/locacoes" element={<LocacaoList />} />
           <Route path="/locacoes/novo" element={<LocacaoForm />} />
           <Route path="/locacoes/:id/devolucao" element={<DevolucaoForm />} />
-          <Route path="/locacoes/:id" element={<LocacaoDetalhesPlaceholder />} />
+          <Route path="/locacoes/:id" element={<LocacaoDetalhe />} />
         </Routes>
       </main>
     </>
