@@ -36,7 +36,8 @@ export function calcularStatusVeiculo(
   );
   if (temLocacaoAberta) return 'LOCADO';
 
-  const hoje = new Date().toISOString().split('T')[0];
+  const agora = new Date();
+  const hoje = `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}-${String(agora.getDate()).padStart(2, '0')}`;
   const temManutencaoHoje = manutencoes.some(
     (m) => m.veiculoId === veiculoId && m.data === hoje,
   );

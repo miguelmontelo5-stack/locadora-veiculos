@@ -3,7 +3,8 @@
  * Retorna true se a CNH está vencida (validadeCnh < hoje).
  */
 export function isCnhVencida(validadeCnh: string): boolean {
-  const hoje = new Date().toISOString().split('T')[0];
+  const agora = new Date();
+  const hoje = `${agora.getFullYear()}-${String(agora.getMonth() + 1).padStart(2, '0')}-${String(agora.getDate()).padStart(2, '0')}`;
   return validadeCnh < hoje;
 }
 
