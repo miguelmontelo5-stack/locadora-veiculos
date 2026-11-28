@@ -1,0 +1,192 @@
+{
+  "marcas": [
+    { "id": "1", "nome": "Volkswagen" },
+    { "id": "2", "nome": "Toyota" },
+    { "id": "3", "nome": "Fiat" },
+    { "id": "4", "nome": "Jeep" }
+  ],
+  "categorias": [
+    { "id": "1", "nome": "Econômico",    "valorLocacao": 120 },
+    { "id": "2", "nome": "Intermediário","valorLocacao": 180 },
+    { "id": "3", "nome": "SUV",          "valorLocacao": 260 },
+    { "id": "4", "nome": "Executivo",    "valorLocacao": 350 }
+  ],
+  "modelos": [
+    { "id": "1", "nome": "Polo",        "ano": 2022, "marcaId": "1", "categoriaId": "1" },
+    { "id": "2", "nome": "Corolla",     "ano": 2023, "marcaId": "2", "categoriaId": "4" },
+    { "id": "3", "nome": "Strada",      "ano": 2021, "marcaId": "3", "categoriaId": "2" },
+    { "id": "4", "nome": "Compass",     "ano": 2023, "marcaId": "4", "categoriaId": "3" }
+  ],
+  "veiculos": [
+    { "id": "1", "chassi": "9BWZZZ377VT004251", "placa": "ABC1D23", "anoFabricacao": 2022, "cor": "Branco",  "kmRodado": 24500, "modeloId": "1" },
+    { "id": "2", "chassi": "9BWZZZ377VT004252", "placa": "BCD2E34", "anoFabricacao": 2023, "cor": "Prata",   "kmRodado": 12800, "modeloId": "2" },
+    { "id": "3", "chassi": "9BWZZZ377VT004253", "placa": "CDE3F45", "anoFabricacao": 2021, "cor": "Vermelho","kmRodado": 38700, "modeloId": "3" },
+    { "id": "4", "chassi": "9BWZZZ377VT004254", "placa": "DEF4G56", "anoFabricacao": 2023, "cor": "Preto",   "kmRodado": 9400,  "modeloId": "4" },
+    { "id": "5", "chassi": "9BWZZZ377VT004255", "placa": "EFG5H67", "anoFabricacao": 2022, "cor": "Cinza",   "kmRodado": 31200, "modeloId": "1" }
+  ],
+  "manutencoes": [
+    {
+      "id": "1",
+      "data": "2026-10-05",
+      "descricao": "Troca de óleo e filtros",
+      "valor": 320.00,
+      "veiculoId": "3"
+    },
+    {
+      "id": "2",
+      "data": "2026-11-27",
+      "descricao": "Revisão completa e alinhamento",
+      "valor": 580.00,
+      "veiculoId": "5"
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nome": "Carlos Eduardo Ferreira",
+      "cpf": "123.456.789-00",
+      "cnh": "12345678900",
+      "validadeCnh": "2028-06-15",
+      "telefone": "(11) 99100-0001",
+      "email": "carlos.ferreira@email.com",
+      "endereco": "Rua das Acácias, 100, São Paulo - SP"
+    },
+    {
+      "id": "2",
+      "nome": "Ana Paula Souza",
+      "cpf": "234.567.890-11",
+      "cnh": "23456789011",
+      "validadeCnh": "2029-03-22",
+      "telefone": "(21) 99200-0002",
+      "email": "ana.souza@email.com",
+      "endereco": "Av. Atlântica, 500, Rio de Janeiro - RJ"
+    },
+    {
+      "id": "3",
+      "nome": "Roberto Lima Santos",
+      "cpf": "345.678.901-22",
+      "cnh": "34567890122",
+      "validadeCnh": "2028-11-30",
+      "telefone": "(31) 99300-0003",
+      "email": "roberto.santos@email.com",
+      "endereco": "Rua Goiás, 200, Belo Horizonte - MG"
+    },
+    {
+      "id": "4",
+      "nome": "Fernanda Costa Oliveira",
+      "cpf": "456.789.012-33",
+      "cnh": "45678901233",
+      "validadeCnh": "2024-01-15",
+      "telefone": "(41) 99400-0004",
+      "email": "fernanda.oliveira@email.com",
+      "endereco": "Rua XV de Novembro, 300, Curitiba - PR"
+    }
+  ],
+  "locacoes": [
+    {
+      "id": "1",
+      "status": "FINALIZADA",
+      "dataRetirada": "2026-11-01",
+      "dataDevolucaoPrevista": "2026-11-08",
+      "dataDevolucaoReal": "2026-11-08",
+      "kmRetirada": 24500,
+      "kmDevolucao": 25380,
+      "valorTotal": 1260.00,
+      "clienteId": "1",
+      "veiculoId": "1"
+    },
+    {
+      "id": "2",
+      "status": "ABERTA",
+      "dataRetirada": "2026-11-25",
+      "dataDevolucaoPrevista": "2026-11-30",
+      "dataDevolucaoReal": null,
+      "kmRetirada": 12800,
+      "kmDevolucao": null,
+      "valorTotal": 1300.00,
+      "clienteId": "2",
+      "veiculoId": "2"
+    }
+  ],
+  "contratos": [
+    {
+      "id": "1",
+      "numero": "CONT-2026-0001",
+      "dataEmissao": "2026-11-01",
+      "termos": "Devolução no prazo acordado; combustível no mesmo nível da retirada; multa de R$ 150,00 por dia de atraso.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "numero": "CONT-2026-0002",
+      "dataEmissao": "2026-11-25",
+      "termos": "Devolução no prazo acordado; combustível no mesmo nível da retirada; multa de R$ 150,00 por dia de atraso.",
+      "locacaoId": "2"
+    }
+  ],
+  "vistorias": [
+    {
+      "id": "1",
+      "tipo": "RETIRADA",
+      "data": "2026-11-01",
+      "km": 24500,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Veículo sem avarias. Pneus em bom estado.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "tipo": "DEVOLUCAO",
+      "data": "2026-11-08",
+      "km": 25380,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Veículo devolvido sem avarias. Limpeza adequada.",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "tipo": "RETIRADA",
+      "data": "2026-11-25",
+      "km": 12800,
+      "nivelCombustivel": "CHEIO",
+      "observacoes": "Veículo sem avarias. Documentação verificada.",
+      "locacaoId": "2"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "1",
+      "data": "2026-11-01",
+      "valor": 630.00,
+      "forma": "CARTAO_CREDITO",
+      "status": "APROVADO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "2",
+      "data": "2026-11-08",
+      "valor": 630.00,
+      "forma": "PIX",
+      "status": "APROVADO",
+      "locacaoId": "1"
+    },
+    {
+      "id": "3",
+      "data": "2026-11-25",
+      "valor": 500.00,
+      "forma": "CARTAO_CREDITO",
+      "status": "APROVADO",
+      "locacaoId": "2"
+    }
+  ],
+  "notasFiscais": [
+    {
+      "id": "1",
+      "numero": "NF-2026-000001",
+      "serie": "001",
+      "dataEmissao": "2026-11-08",
+      "valor": 1260.00,
+      "locacaoId": "1"
+    }
+  ]
+}
